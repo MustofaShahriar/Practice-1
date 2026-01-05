@@ -1,0 +1,17 @@
+.b2 {
+    background-color: rgb(17, 217, 224);
+    border-radius: 5px;
+    border: 1px solid black;        
+}
+.Profile {
+    border: 1px solid black;
+    border-radius: 25px;
+    width: 300px;
+    padding: 10px;
+    text-align: center;
+    justify-content: center;
+    background-color: rgb(149, 214, 245);
+
+}
+
+    

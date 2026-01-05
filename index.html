@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsletter</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 100px;
+            margin-top: 50px;
+            min-height: 100vh;      
+            background-color: #f5f5f5;
+        }
+        h1 {
+            text-shadow: 0px 0px 3px #ff0000, 0 0 3px #0000ff; 
+            margin-top: 0
+        }
+        img {
+            width: 250px;
+            height: 200px;
+            object-fit: cover;
+            }
+        .main {
+            border: 1px solid black;
+            border-radius: 25px;
+            box-sizing: border-box;
+            padding: 10px;
+            width: 380px;
+            height: 430px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background-color: antiquewhite;
+        }
+        .button {
+            display: flex;
+            flex-direction: row;
+            gap: 25px;
+            padding-bottom: 8px;
+        }
+        
+        p {
+            text-align: justify;
+            word-spacing: -2px;
+            margin-top: 30px;
+        } 
+        .b1 {
+            background-color: rgb(62, 64, 219);
+            border-radius: 5px;
+            border: 1px solid black;
+        }   
+        /* PROFILE */
+        .avatar {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+        }
+        h2 {
+        color: white;
+        text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px red;
+        }
+        .info {
+            text-align: justify;
+            word-spacing: -1px;
+            letter-spacing: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div class="Profile">
+        <h2>My profile</h2>
+        <img class="avatar" src="https://img.freepik.com/free-vector/blue-circle-with-white-user_78370-4707.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+        <p class="info">Hello, I am Mustofa Shahriar, a passionate web developer with a love for creating beautiful and functional websites. Welcome to my profile!</p>    
+        <button style="border-radius: 5px; background-color: antiquewhite; border: 1px solid black">Visit Profile</button>
+    </div>
+    <div class="main">
+        <h1>Fire Sale</h1>
+        <img src="https://s7d1.scene7.com/is/image/dmqualcommprod/notebook-xps-13-9345-oled-silver-cart-480-front?$QC_Responsive$&fmt=png-alpha" alt="">
+        <p >
+            Get the latest Surface Laptop at an unbeatable price! For a limited time only, enjoy massive discounts on the sleek and powerful Surface Laptop. Whether you're working, studying, or creating, the Surface Laptop offers exceptional performance and style. Don't miss out on this fire sale – upgrade your tech today!            
+        </p>
+        <div class="button">
+        <button class="b1">View details</button>
+        <button class="b2">Buy Now</button>
+        <button style="background-color: rgb(89, 40, 129); border-radius: 5px; border: 1px solid black;">View More</button>
+        </div>
+    </div>
+</body>
+</html>
